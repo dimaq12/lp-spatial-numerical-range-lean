@@ -21,7 +21,7 @@
     "Lean 4",
     "Mathlib"
   ],
-  "description": "Paper and Lean 4 formalisation on spatial numerical ranges W_p(T) of operators on l_p^n, 1 < p < infinity: star-shapedness on l_p^2, convexity for oriented-forest supports, the bound e n^{|1/p-1/2|} for complex weighted shifts, the constant (cos(pi/(n+1)))^{-(n-1)} n^{|1/p-1/2|} for the truncated shift, and uniform boundedness for the upper triangular all-ones matrices when p is not 2. These results are proved in Lean (37 modules); Kahane's lower bound and the other analytical inputs are stated as such in the paper. The Lean 4 sources build with Mathlib v4.36.0; an axiom audit (AxiomAudit.lean) checks that every audited declaration depends at most on the standard axioms propext, Classical.choice and Quot.sound, with no sorry and no native_decide.",
+  "description": "Paper and Lean 4 formalisation on spatial numerical ranges W_p(T) of operators on l_p^n, 1 < p < infinity: star-shapedness on l_p^2, convexity for oriented-forest supports, the bound e n^{|1/p-1/2|} for complex weighted shifts, the constant (cos(pi/(n+1)))^{-(n-1)} n^{|1/p-1/2|} for the truncated shift, and uniform boundedness for the upper triangular all-ones matrices when p is not 2. These results are proved in Lean (39 modules); Kahane's lower bound and the other analytical inputs are stated as such in the paper. The Lean 4 sources build with Mathlib v4.36.0; an axiom audit (AxiomAudit.lean) checks that every audited declaration depends at most on the standard axioms propext, Classical.choice and Quot.sound, with no sorry and no native_decide.",
   "related_identifiers": [
     {
       "identifier": "https://github.com/dimaq12/lp-spatial-numerical-range-lean",

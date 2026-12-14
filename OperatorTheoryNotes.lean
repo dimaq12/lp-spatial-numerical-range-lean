@@ -27,6 +27,7 @@ import OperatorTheoryNotes.CrouzeixPalenciaGeneral
 import OperatorTheoryNotes.CrouzeixPalenciaCorollaries
 import OperatorTheoryNotes.WeightedShiftUniformBound
 import OperatorTheoryNotes.WeightedShiftSharpGrowth
+import OperatorTheoryNotes.LpGrowthClassClosures
 import OperatorTheoryNotes.SimilarityInclusionReduction
 import OperatorTheoryNotes.UpperOnesGrowthSharp
 import OperatorTheoryNotes.BidiagonalLpGrowth
@@ -35,3 +36,4 @@ import OperatorTheoryNotes.CrouzeixSharpTwo
 import OperatorTheoryNotes.BanachMazurSimilarityReduction
 import OperatorTheoryNotes.ComplexShiftSharpEulerBound
 import OperatorTheoryNotes.TruncatedShiftAsymptoticOne
+import OperatorTheoryNotes.LpDirectSumSharpEulerClosure

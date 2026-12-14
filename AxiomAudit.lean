@@ -1011,6 +1011,35 @@ standard axioms `propext`, `Classical.choice` and `Quot.sound`. Run with
 #print axioms OperatorTheoryNotes.LpCrouzeixAndHermitianRigidity.vec2
 #print axioms OperatorTheoryNotes.LpCrouzeixAndHermitianRigidity.wpt_mem_spatialRange
 
+-- LpDirectSumSharpEulerClosure (6 declarations)
+#print axioms OperatorTheoryNotes.LpDirectSumSharpEulerClosure.affine_reindex_complexShift_euler
+#print axioms OperatorTheoryNotes.LpDirectSumSharpEulerClosure.bidiagonalBlock
+#print axioms OperatorTheoryNotes.LpDirectSumSharpEulerClosure.blockDiagonal'_normal_or_complexShift_euler
+#print axioms OperatorTheoryNotes.LpDirectSumSharpEulerClosure.jordanMatrix_euler
+#print axioms OperatorTheoryNotes.LpDirectSumSharpEulerClosure.upperWeightedShift
+#print axioms OperatorTheoryNotes.LpDirectSumSharpEulerClosure.upperWeightedShift_eq_reindex
+
+-- LpGrowthClassClosures (19 declarations)
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.aeval_fromBlocks
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.aeval_reindex
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.aeval_smul_add_smul_one
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.blockDiagonal'_hasWBoundFor_growth
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.blockDiagonal'_normal_or_weightedShift
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.fromBlocks_hasWBoundFor
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.fromBlocks_hasWBoundFor_growth
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.hasWBoundFor_affine
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.hasWBoundFor_of_lpN_bound
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.hasWBoundFor_reindex
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.infDist_mul_lpN_le
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.norm_dualC
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.norm_sum_mul_dualC_le
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.normal_hasWBoundFor
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.resolvent_inv_bound
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.resolvent_lower_bound
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.spatialRangeN_subset_fromBlocks_left
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.spatialRangeN_subset_fromBlocks_right
+#print axioms OperatorTheoryNotes.LpGrowthClassClosures.truncShift_hasWBoundFor
+
 -- LpSpatialNumericalRange (159 declarations)
 #print axioms OperatorTheoryNotes.LpSpatialNumericalRange.InW
 #print axioms OperatorTheoryNotes.LpSpatialNumericalRange.IsBlockSum12.brecOn

@@ -32,6 +32,8 @@ $e\, n^{\alpha_p}$; and the upper-triangular all-ones matrices $U_n$ have $\math
 | truncated shift, constant $(\cos\frac{\pi}{n+1})^{-(n-1)}$ | `TruncatedShiftAsymptoticOne.truncShift_hasWBoundFor_cos` |
 | $(\cos\frac{\pi}{n+1})^{-(n-1)} \to 1$ | `TruncatedShiftAsymptoticOne.tendsto_cos_inv_pow_one` |
 | complex weighted shifts, $e\, n^{\alpha_p}$ | `ComplexShiftSharpEulerBound.complexWeightedShift_growth_two_sided_euler` |
+| direct sums of normal blocks and permuted affine complex shifts, $e\, n^{\alpha_p}$ | `LpDirectSumSharpEulerClosure.blockDiagonal'_normal_or_complexShift_euler` |
+| matrices in Jordan normal form, $e\, n^{\alpha_p}$ | `LpDirectSumSharpEulerClosure.jordanMatrix_euler` |
 | bidiagonal matrices | `BidiagonalLpGrowth.bidiag_growth_two_sided` |
 | $U_n$, uniform bound | `ComplexShiftAndUpperOnesComplete.upperOnes_hasWBoundFor_uniform` |
 
@@ -53,14 +55,14 @@ The axiom audit prints the axioms of every public theorem and definition of the 
 lake env lean AxiomAudit.lean
 ```
 
-All 1668 entries depend at most on the standard axioms `propext`, `Classical.choice` and
+All 1693 entries depend at most on the standard axioms `propext`, `Classical.choice` and
 `Quot.sound`; there is no `sorry` and no use of `native_decide` (`Lean.ofReduceBool`).
 
 ## Contents
 
 | Path | Description |
 |---|---|
-| `OperatorTheoryNotes/` | Lean 4 library, 37 modules (namespace `OperatorTheoryNotes`) |
+| `OperatorTheoryNotes/` | Lean 4 library, 39 modules (namespace `OperatorTheoryNotes`) |
 | `OperatorTheoryNotes.lean` | root file importing all modules |
 | `AxiomAudit.lean` | `#print axioms` for every public declaration |
 | `paper/lp_spatial_numerical_range.tex`, `.pdf` | the paper (with `lp_refs.bib`) |
