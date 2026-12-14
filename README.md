@@ -1,0 +1,69 @@
+# Spatial numerical ranges on $\ell_p^n$
+
+Lean 4 formalisation accompanying the paper
+[*Spatial numerical ranges and finite-dimensional Crouzeix-type constants on $\ell_p^n$*](paper/lp_spatial_numerical_range.pdf).
+
+Let $1 < p < \infty$, $T \in \mathcal L(\ell_p^n)$, and $J(x) = (x_j |x_j|^{p-2})$ the duality map
+for $\|x\|_p = 1$. The spatial numerical range is
+$W(T) = \{\langle Tx, J(x) \rangle : \|x\|_p = 1\}$, with $\langle x, y \rangle = \sum_j x_j \overline{y_j}$.
+We answer the question after Remark 2.9 of M\"uller and Tomilov: $W(T)$ is star-shaped for every
+$T \in \mathcal L(\ell_p^2)$, with an explicit star-centre. For larger $n$, $W(T)$ is convex when the
+support digraph of $T$ is an oriented forest, and star-shaped in several further cases (bipartite
+$d_0 I + H$, oriented cut vertices). The constants $\mathcal C^W_{n,p}$ are finite in every
+dimension. Concerning Question 4.18, with $\alpha_p = |1/p - 1/2|$: for the truncated shift $S_n$,
+$\mathcal C^W(S_n) \le (\cos\frac{\pi}{n+1})^{-(n-1)} n^{\alpha_p} = (1 + O(n^{-1})) n^{\alpha_p}$, which
+improves the constant $e$ of Proposition 4.16 to $1$; for complex weighted shifts the bound is
+$e\, n^{\alpha_p}$; and the upper-triangular all-ones matrices $U_n$ have $\mathcal C^W(U_n) = O_p(1)$.
+
+## Main results
+
+| Result | Lean declaration |
+|---|---|
+| $W(T)$ star-shaped on $\ell_p^2$ | `LpSpatialNumericalRange.spatialRange_star_shaped` |
+| explicit star-centre | `LpSpatialNumericalRange.star_center_rStar` |
+| convexity for oriented forests | `TreeGraphStarShaped.convex_spatialRangeN_of_forest` |
+| bipartite case | `BipartiteAndTridiagonalStarShaped.starConvex_of_isBipartite` |
+| cut vertices | `AcyclicStarShaped.starConvex_spatialRangeN_of_cut` |
+| finiteness of $\mathcal C^W_{n,p}$ | `LpSpatialRangeAllDimComplete.crouzeix_spatialRange_lp_finite_all_dim` |
+| truncated shift, constant $(\cos\frac{\pi}{n+1})^{-(n-1)}$ | `TruncatedShiftAsymptoticOne.truncShift_hasWBoundFor_cos` |
+| $(\cos\frac{\pi}{n+1})^{-(n-1)} \to 1$ | `TruncatedShiftAsymptoticOne.tendsto_cos_inv_pow_one` |
+| complex weighted shifts, $e\, n^{\alpha_p}$ | `ComplexShiftSharpEulerBound.complexWeightedShift_growth_two_sided_euler` |
+| bidiagonal matrices | `BidiagonalLpGrowth.bidiag_growth_two_sided` |
+| $U_n$, uniform bound | `ComplexShiftAndUpperOnesComplete.upperOnes_hasWBoundFor_uniform` |
+
+All names are in the namespace `OperatorTheoryNotes`; the first component is the module. The
+appendix of the paper lists the declaration for each formalised statement; the lower bound for
+$\mathcal C^W(S_n)$ uses Kahane's ultraflat polynomials and is not formalised.
+
+## Building
+
+The library uses Lean `leanprover/lean4:v4.36.0` and Mathlib (`v4.36.0`, pinned in `lake-manifest.json`).
+
+```
+lake exe cache get && lake build
+```
+
+The axiom audit prints the axioms of every public theorem and definition of the library:
+
+```
+lake env lean AxiomAudit.lean
+```
+
+All 1662 entries depend at most on the standard axioms `propext`, `Classical.choice` and
+`Quot.sound`; there is no `sorry` and no use of `native_decide` (`Lean.ofReduceBool`).
+
+## Contents
+
+| Path | Description |
+|---|---|
+| `OperatorTheoryNotes/` | Lean 4 library, 37 modules (namespace `OperatorTheoryNotes`) |
+| `OperatorTheoryNotes.lean` | root file importing all modules |
+| `AxiomAudit.lean` | `#print axioms` for every public declaration |
+| `paper/lp_spatial_numerical_range.tex`, `.pdf` | the paper (with `lp_refs.bib`) |
+
+The modules are the minimal set closed under `import` containing the modules cited in the
+paper.
+
+## License
+
+Apache License 2.0, see `LICENSE`.
