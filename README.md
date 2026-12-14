@@ -1,5 +1,9 @@
 # Spatial numerical ranges on $\ell_p^n$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25173372.svg)](https://doi.org/10.5281/zenodo.25173372)
+
+Author: Dmitry Serikov (dmitry.serikoff@gmail.com) · Repository: https://github.com/dimaq12/lp-spatial-numerical-range-lean · Zenodo DOI: [10.5281/zenodo.25173372](https://doi.org/10.5281/zenodo.25173372) (all versions: [10.5281/zenodo.25173371](https://doi.org/10.5281/zenodo.25173371))
+
 Lean 4 formalisation accompanying the paper
 [*Spatial numerical ranges and finite-dimensional Crouzeix-type constants on $\ell_p^n$*](paper/lp_spatial_numerical_range.pdf).
 
